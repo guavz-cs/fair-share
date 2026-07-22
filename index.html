@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CocktailBill</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍸 CocktailBill</h1>
+        <p>Split bills with friends in seconds.</p>
+    </header>
+
+    <!-- Dashboard -->
+    <main id="dashboard">
+
+        <section class="actions">
+            <button id="newBillBtn">+ New Bill</button>
+        </section>
+
+        <section class="card">
+            <h2>Recent Bills</h2>
+
+            <div id="billList">
+
+                <!-- Example Card -->
+                <div class="bill-card">
+                    <h3>Friday Cocktails</h3>
+                    <p>Total: R1,250</p>
+                    <p>Participants: 4</p>
+                    <span class="status pending">Pending</span>
+                </div>
+
+                <div class="bill-card">
+                    <h3>Pizza Night</h3>
+                    <p>Total: R850</p>
+                    <p>Participants: 3</p>
+                    <span class="status settled">Settled</span>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Create Bill -->
+    <main id="createBill" hidden>
+
+        <section class="card">
+
+            <h2>Create Bill</h2>
+
+            <div class="form-group">
+                <label for="billName">Bill Name</label>
+                <input
+                    id="billName"
+                    type="text"
+                    placeholder="Friday Cocktails">
+            </div>
+
+            <div class="form-group">
+                <label for="billAmount">Total Amount</label>
+                <input
+                    id="billAmount"
+                    type="number"
+                    placeholder="1250">
+            </div>
+
+            <div class="buttons">
+                <button id="createBillBtn">
+                    Create Bill
+                </button>
+
+                <button id="cancelBtn">
+                    Cancel
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
